@@ -1,11 +1,11 @@
 import os
 
 PITCH = (
-    "Meet the Kilo Slice: a 1 kg pizza with about 190 g protein that tastes like Friday night. "
-    "Mix 280 g strong flour, 25 g vital wheat gluten, 90 g Greek yogurt, yeast and warm water for a 400 g dough (64 g protein), rest 30 minutes, then stretch thin. "
-    "Add 120 g garlicky tomato passata, then scatter 200 g mozzarella, 50 g parmesan (66 g), 150 g paprika chicken and 80 g turkey pepperoni (64 g). "
-    "12 minutes at 250C gives a blistered rim, bubbling cheese and crisp pepperoni cups. "
-    "Eight slices, about 24 g protein each. Supermarket ingredients, one bowl, a home oven. Bake it tonight."
+    "Meet the Kilo Slice: 1 kg pizza, 192 g protein, still tastes like Friday night. "
+    "Mix 190 g strong flour, 40 g vital wheat gluten, 90 g 0% Greek yogurt, 71 g warm water, 5 g yeast, 4 g salt in one bowl, knead briefly, rest 30 minutes: 400 g dough (64 g protein). "
+    "Stretch thin, spread 120 g garlicky passata (2 g), add 200 g low-moisture mozzarella, 50 g parmesan (62 g), 160 g cooked paprika chicken breast and 70 g turkey pepperoni (64 g). "
+    "Bake 12 minutes at 250C: blistered rim, bubbling cheese, crisp pepperoni cups. "
+    "Eight 24 g-protein slices. Supermarket ingredients, home oven. Bake it tonight."
 )
 
 
